@@ -1,0 +1,32 @@
+{
+  "name": "PycoClaw Studio",
+  "short_name": "PycoClaw",
+  "description": "Set up PycoClaw from your browser: put PFC, the agent, on a board, give it a model, and talk to it.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#050810",
+  "theme_color": "#050810",
+  "icons": [
+    {
+      "src": "./media/icon-pycoclaw-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./media/icon-pycoclaw-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./media/icon-pycoclaw-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
